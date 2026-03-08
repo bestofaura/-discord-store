@@ -1,0 +1,17 @@
+# skript made by BestOfAura / Cerm_
+# you need to have Skript.sk installed. ( Common sense )|
+# If the options tab doesnt work, please delete it and just remove {exampe} and just copy an paste ur links.
+
+options:
+    discord-link: https://discord.gg/yourserver
+    store-link: https://store.yourserver.com
+
+command /discord:
+    trigger:
+        send "&9&lDISCORD&7 - &f{@discord-link}" to player
+        play sound "entity.experience_orb.pickup" with volume 1 and pitch 1 to player
+
+command /store:
+    trigger:
+        send "&6&lSTORE&7 - &f{@store-link}" to player
+        play sound "entity.experience_orb.pickup" with volume 1 and pitch 1 to player
